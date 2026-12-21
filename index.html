@@ -21,7 +21,7 @@ function demoToast(id,msg){const t=document.getElementById(id);t.textContent=msg
 function registerDemo(){
  const phone=document.getElementById('phoneNumber').value.trim();
  const adult=document.getElementById('adult').checked;
- const validPhone=/^(?:\\+?\\d{7,15}|1[3-9]\\d{9})$/.test(phone);
+ const validPhone=/^(?:\+?\d{7,15}|1[3-9]\d{9})$/.test(phone);
  if(!validPhone){alert('请检查手机号格式。演示版不发送验证码。');return}
  if(!adult){alert('请先确认已年满18周岁。');return}
  const nick=document.getElementById('registerNickname').value.trim();
